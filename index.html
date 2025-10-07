@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROCK PAPER SCISSORS GAME</title>
+    <style>
+        .copyright{
+            text-align: left;
+            font-size: 14px;
+            padding: 10px;
+            background-color: rgb(18, 238, 18);
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+        </style>
+    <link rel="stylesheet" href="style.css">
+     <script src="ropasci.js" defer></script>
+</head>
+
+<body>
+    <div class="bdd">
+
+    <header class="heading-section">
+        <h3>&copy 2025 <a href="https://github.com/kamauJeff/ROCK-PAPER-SCISSORS.git">Jeffrey Kamau</a></h3>
+        <div class="scoreboard">
+            <p>Player Score: <span id="player-score">0</span></p>
+            <p>Computer Score: <span id="computer-score">0</span></p>
+        </div>
+        
+    </header>
+    <main>
+        <div class="all">
+        <div class="computer">
+            <h3 class="computer-heading">Computer</h3>
+            <div class="computer-choices">
+            <button class="btn">✊</button>        
+        </div>
+
+        <div id="result">RESULT!</div>
+
+        
+
+        <div class="player">
+            <h3 class="player-heading">Player</h3>
+            <div class="player-choices">
+            <button class="btn">👋</button>
+        </div>
+        
+         
+
+        <div class="choices">            
+            <button class="choice" data-choice="rock" aria-label="choose Rock">✊  Rock</button>
+            <button class="choice" data-choice="paper" aria-label="choose Paper">🖐️Paper</button>
+            <button class="choice" data-choice="scissors" aria-label="choose Scissors">✌️Scissors</button>
+        </div>
+        </div>
+    </main>
+    </div>
+</body>
+</html>

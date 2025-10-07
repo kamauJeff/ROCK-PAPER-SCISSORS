@@ -1,0 +1,95 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    
+
+}
+
+.heading-section{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1rem solid hotpink; */
+}
+#scoreboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #ccc;
+}
+.computer-player {
+    border: 1rem solid rgba(0, 26, 255, 0.178);
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+.computer {
+    /* border: 1rem solid blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 20vh;
+
+    /* padding: 2rem; */
+
+}
+
+.player {
+    /* border: 1rem solid yellow; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 2rem; */
+}
+#result{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* height: 5vh; */
+    /* font-size: 27px; */
+}
+
+ .btn {
+    padding: .2rem;
+    font-size: 3rem;
+} 
+
+.choice {
+    border: 1 solid red;
+   padding: .3rem;
+   font-size: 1rem;
+   gap: 3rem;
+
+}
+
+.bdd {
+    border: 1rem solid rgb(4, 5, 0);
+     background: greenyellow;
+     width: 50%;
+     display: grid;
+     height: 100vh;
+
+}
+.all {
+    /* border: 1rem solid red; */
+    display: flex;
+    gap: 4rem;
+
+}
+.choices{
+    padding: 1.8rem;
+    justify-items: center;
+    margin: 0 1rem;
+
+}
